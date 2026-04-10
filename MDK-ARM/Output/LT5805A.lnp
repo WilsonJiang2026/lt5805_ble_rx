@@ -1,0 +1,20 @@
+--cpu Cortex-M0+
+".\output\system_py32f002b.o"
+".\output\startup_py32f002bxx.o"
+".\output\main.o"
+".\output\py32f002b_it.o"
+".\output\py32f002b_hal_msp.o"
+".\output\oled.o"
+".\output\lt8960ldrv.o"
+".\output\py32f002bxx_ll_start_kit.o"
+".\output\py32f002b_hal_flash.o"
+".\output\py32f002b_hal_cortex.o"
+".\output\py32f002b_hal.o"
+".\output\py32f002b_ll_utils.o"
+".\output\py32f002b_ll_usart.o"
+".\output\py32f002b_ll_gpio.o"
+".\output\py32f002b_ll_rcc.o"
+--library_type=microlib --strict --scatter ".\Output\LT5805A.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Output\LT5805A.map" -o .\Output\LT5805A.axf

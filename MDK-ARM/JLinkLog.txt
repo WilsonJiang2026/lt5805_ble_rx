@@ -1,0 +1,1265 @@
+T6794 000:072.125   SEGGER J-Link V7.67d (beta) Log File
+T6794 000:072.578   DLL Compiled: Jul  5 2022 16:13:51
+T6794 000:072.608   Logging started @ 2023-08-15 02:24
+T6794 000:072.634 - 72.648ms
+T6794 000:072.675 JLINK_SetWarnOutHandler(...)
+T6794 000:072.704 - 0.043ms
+T6794 000:072.741 JLINK_OpenEx(...)
+T6794 000:075.404   Firmware: J-Link V9 compiled May  7 2021 16:26:12
+T6794 000:076.054   Firmware: J-Link V9 compiled May  7 2021 16:26:12
+T6794 000:076.295   Decompressing FW timestamp took 186 us
+T6794 000:084.400   Hardware: V9.50
+T6794 000:084.484   S/N: 69531493
+T6794 000:084.524   OEM: SEGGER
+T6794 000:084.564   Feature(s): JFlash, GDB, RDI, FlashBP, FlashDL
+T6794 000:087.282   TELNET listener socket opened on port 19021
+T6794 000:087.600   WEBSRV WEBSRV_Init(): Starting webserver thread(s)
+T6794 000:087.959   WEBSRV Webserver running on local port 19080
+T6794 000:100.890 - 28.220ms returns "O.K."
+T6794 000:101.028 JLINK_SetErrorOutHandler(...)
+T6794 000:101.071 - 0.064ms
+T6794 000:101.142 JLINK_ExecCommand("ProjectFile = "D:\111\SDK\LT5805E(LT8960L+普冉002B)TSSOP24\LT5805A_SDK_v1.2\1_Software\09_蓝牙通讯\接收\MDK-ARM\JLinkSettings.ini"", ...). 
+T6794 000:117.463   Ref file found at: D:\Keil_v5\ARM\Segger\JLinkDevices.ref
+T6794 000:117.836   XML referenced by ref file: C:\Program Files (x86)\SEGGER\JLink\JLinkDevices.xml
+T6794 000:118.173   C:\Program Files (x86)\SEGGER\JLink\JLinkDevices.xml evaluated successfully.
+T6794 000:118.205     Device entry created:  PY32F002Ax5
+T6794 000:118.229       ChipInfo:
+T6794 000:118.256         Vendor:        Puya
+T6794 000:118.290         Name:          PY32F002Ax5
+T6794 000:118.324         WorkRAMAddr:   0x20000000
+T6794 000:118.358         WorkRAMSize:   0x00000C00
+T6794 000:118.396         Core:          JLINK_CORE_CORTEX_M0
+T6794 000:118.431       FlashBankInfo:
+T6794 000:118.454         Name:          Main Flash
+T6794 000:118.488         BaseAddr:      0x08000000
+T6794 000:118.522         MaxSize:       0x00005000
+T6794 000:118.809         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:118.849         AlwaysPresent: 1
+T6794 000:118.883       FlashBankInfo:
+T6794 000:118.905         Name:          Option Bytes
+T6794 000:118.939         BaseAddr:      0x1FFF0E80
+T6794 000:118.973         MaxSize:       0x00000010
+T6794 000:119.215         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:119.254         AlwaysPresent: 1
+T6794 000:119.330     Device entry created:  PY32F002Bx5
+T6794 000:119.357       ChipInfo:
+T6794 000:119.383         Vendor:        Puya
+T6794 000:119.422         Name:          PY32F002Bx5
+T6794 000:119.460         WorkRAMAddr:   0x20000000
+T6794 000:119.499         WorkRAMSize:   0x00000C00
+T6794 000:119.537         Core:          JLINK_CORE_CORTEX_M0
+T6794 000:119.576       FlashBankInfo:
+T6794 000:119.602         Name:          Main Flash
+T6794 000:119.645         BaseAddr:      0x08000000
+T6794 000:119.687         MaxSize:       0x00006000
+T6794 000:120.055         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:120.099         AlwaysPresent: 1
+T6794 000:120.134       FlashBankInfo:
+T6794 000:120.156         Name:          Option Bytes
+T6794 000:120.191         BaseAddr:      0x1FFF0080
+T6794 000:120.225         MaxSize:       0x00000010
+T6794 000:120.488         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:120.528         AlwaysPresent: 1
+T6794 000:120.574     Device entry created:  PY32F003x4
+T6794 000:120.596       ChipInfo:
+T6794 000:120.619         Vendor:        Puya
+T6794 000:120.653         Name:          PY32F003x4
+T6794 000:120.687         WorkRAMAddr:   0x20000000
+T6794 000:120.721         WorkRAMSize:   0x00000800
+T6794 000:120.755         Core:          JLINK_CORE_CORTEX_M0
+T6794 000:120.788       FlashBankInfo:
+T6794 000:120.811         Name:          Main Flash
+T6794 000:120.844         BaseAddr:      0x08000000
+T6794 000:120.878         MaxSize:       0x00004000
+T6794 000:121.122         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:121.162         AlwaysPresent: 1
+T6794 000:121.196       FlashBankInfo:
+T6794 000:121.316         Name:          Option Bytes
+T6794 000:121.351         BaseAddr:      0x1FFF0E80
+T6794 000:121.384         MaxSize:       0x00000010
+T6794 000:121.629         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:121.669         AlwaysPresent: 1
+T6794 000:121.711     Device entry created:  PY32F003x6
+T6794 000:121.734       ChipInfo:
+T6794 000:121.757         Vendor:        Puya
+T6794 000:121.790         Name:          PY32F003x6
+T6794 000:121.824         WorkRAMAddr:   0x20000000
+T6794 000:121.858         WorkRAMSize:   0x00001000
+T6794 000:121.892         Core:          JLINK_CORE_CORTEX_M0
+T6794 000:121.925       FlashBankInfo:
+T6794 000:121.948         Name:          Main Flash
+T6794 000:121.981         BaseAddr:      0x08000000
+T6794 000:122.015         MaxSize:       0x00008000
+T6794 000:122.259         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:122.298         AlwaysPresent: 1
+T6794 000:122.332       FlashBankInfo:
+T6794 000:122.355         Name:          Option Bytes
+T6794 000:122.389         BaseAddr:      0x1FFF0E80
+T6794 000:122.423         MaxSize:       0x00000010
+T6794 000:122.663         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:122.702         AlwaysPresent: 1
+T6794 000:122.745     Device entry created:  PY32F003x8
+T6794 000:122.768       ChipInfo:
+T6794 000:122.790         Vendor:        Puya
+T6794 000:122.824         Name:          PY32F003x8
+T6794 000:122.857         WorkRAMAddr:   0x20000000
+T6794 000:122.891         WorkRAMSize:   0x00001000
+T6794 000:122.925         Core:          JLINK_CORE_CORTEX_M0
+T6794 000:122.959       FlashBankInfo:
+T6794 000:122.981         Name:          Main Flash
+T6794 000:123.015         BaseAddr:      0x08000000
+T6794 000:123.048         MaxSize:       0x00010000
+T6794 000:123.297         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:123.336         AlwaysPresent: 1
+T6794 000:123.370       FlashBankInfo:
+T6794 000:123.393         Name:          Option Bytes
+T6794 000:123.427         BaseAddr:      0x1FFF0E80
+T6794 000:123.461         MaxSize:       0x00000010
+T6794 000:123.704         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:123.743         AlwaysPresent: 1
+T6794 000:123.794     Device entry created:  PY32F030x3
+T6794 000:123.821       ChipInfo:
+T6794 000:123.847         Vendor:        Puya
+T6794 000:123.885         Name:          PY32F030x3
+T6794 000:123.925         WorkRAMAddr:   0x20000000
+T6794 000:123.961         WorkRAMSize:   0x00000800
+T6794 000:123.995         Core:          JLINK_CORE_CORTEX_M0
+T6794 000:124.029       FlashBankInfo:
+T6794 000:124.053         Name:          Main Flash
+T6794 000:124.086         BaseAddr:      0x08000000
+T6794 000:124.120         MaxSize:       0x00002000
+T6794 000:124.406         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:124.446         AlwaysPresent: 1
+T6794 000:124.480       FlashBankInfo:
+T6794 000:124.502         Name:          Option Bytes
+T6794 000:124.537         BaseAddr:      0x1FFF0E80
+T6794 000:124.571         MaxSize:       0x00000010
+T6794 000:124.814         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:124.853         AlwaysPresent: 1
+T6794 000:124.894     Device entry created:  PY32F030x4
+T6794 000:124.917       ChipInfo:
+T6794 000:124.939         Vendor:        Puya
+T6794 000:124.973         Name:          PY32F030x4
+T6794 000:125.006         WorkRAMAddr:   0x20000000
+T6794 000:125.040         WorkRAMSize:   0x00000800
+T6794 000:125.074         Core:          JLINK_CORE_CORTEX_M0
+T6794 000:125.107       FlashBankInfo:
+T6794 000:125.130         Name:          Main Flash
+T6794 000:125.163         BaseAddr:      0x08000000
+T6794 000:125.197         MaxSize:       0x00004000
+T6794 000:125.440         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:125.480         AlwaysPresent: 1
+T6794 000:125.514       FlashBankInfo:
+T6794 000:125.536         Name:          Option Bytes
+T6794 000:125.570         BaseAddr:      0x1FFF0E80
+T6794 000:125.604         MaxSize:       0x00000010
+T6794 000:125.838         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:125.884         AlwaysPresent: 1
+T6794 000:125.924     Device entry created:  PY32F030x6
+T6794 000:125.947       ChipInfo:
+T6794 000:125.969         Vendor:        Puya
+T6794 000:126.002         Name:          PY32F030x6
+T6794 000:126.036         WorkRAMAddr:   0x20000000
+T6794 000:126.070         WorkRAMSize:   0x00001000
+T6794 000:126.103         Core:          JLINK_CORE_CORTEX_M0
+T6794 000:126.137       FlashBankInfo:
+T6794 000:126.159         Name:          Main Flash
+T6794 000:126.193         BaseAddr:      0x08000000
+T6794 000:126.226         MaxSize:       0x00008000
+T6794 000:126.463         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:126.505         AlwaysPresent: 1
+T6794 000:126.553       FlashBankInfo:
+T6794 000:126.587         Name:          Option Bytes
+T6794 000:126.623         BaseAddr:      0x1FFF0E80
+T6794 000:126.663         MaxSize:       0x00000010
+T6794 000:126.951         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:126.992         AlwaysPresent: 1
+T6794 000:127.033     Device entry created:  PY32F030x7
+T6794 000:127.056       ChipInfo:
+T6794 000:127.078         Vendor:        Puya
+T6794 000:127.112         Name:          PY32F030x7
+T6794 000:127.146         WorkRAMAddr:   0x20000000
+T6794 000:127.179         WorkRAMSize:   0x00001800
+T6794 000:127.213         Core:          JLINK_CORE_CORTEX_M0
+T6794 000:127.247       FlashBankInfo:
+T6794 000:127.269         Name:          Main Flash
+T6794 000:127.303         BaseAddr:      0x08000000
+T6794 000:127.336         MaxSize:       0x0000C000
+T6794 000:127.581         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:127.620         AlwaysPresent: 1
+T6794 000:127.654       FlashBankInfo:
+T6794 000:127.677         Name:          Option Bytes
+T6794 000:127.711         BaseAddr:      0x1FFF0E80
+T6794 000:127.744         MaxSize:       0x00000010
+T6794 000:127.978         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:128.017         AlwaysPresent: 1
+T6794 000:128.057     Device entry created:  PY32F030x8
+T6794 000:128.080       ChipInfo:
+T6794 000:128.102         Vendor:        Puya
+T6794 000:128.136         Name:          PY32F030x8
+T6794 000:128.170         WorkRAMAddr:   0x20000000
+T6794 000:128.204         WorkRAMSize:   0x00002000
+T6794 000:128.238         Core:          JLINK_CORE_CORTEX_M0
+T6794 000:128.271       FlashBankInfo:
+T6794 000:128.294         Name:          Main Flash
+T6794 000:128.327         BaseAddr:      0x08000000
+T6794 000:128.361         MaxSize:       0x00010000
+T6794 000:128.634         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:128.677         AlwaysPresent: 1
+T6794 000:128.711       FlashBankInfo:
+T6794 000:128.734         Name:          Option Bytes
+T6794 000:128.768         BaseAddr:      0x1FFF0E80
+T6794 000:128.802         MaxSize:       0x00000010
+T6794 000:129.048         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:129.087         AlwaysPresent: 1
+T6794 000:129.127     Device entry created:  PY32F071x6
+T6794 000:129.150       ChipInfo:
+T6794 000:129.172         Vendor:        Puya
+T6794 000:129.206         Name:          PY32F071x6
+T6794 000:129.240         WorkRAMAddr:   0x20000000
+T6794 000:129.274         WorkRAMSize:   0x00001000
+T6794 000:129.308         Core:          JLINK_CORE_CORTEX_M0
+T6794 000:129.342       FlashBankInfo:
+T6794 000:129.364         Name:          Main Flash
+T6794 000:129.405         BaseAddr:      0x08000000
+T6794 000:129.439         MaxSize:       0x00008000
+T6794 000:129.683         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:129.722         AlwaysPresent: 1
+T6794 000:129.756       FlashBankInfo:
+T6794 000:129.778         Name:          Option Bytes
+T6794 000:129.812         BaseAddr:      0x1FFF3100
+T6794 000:129.845         MaxSize:       0x00000020
+T6794 000:130.079         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:130.118         AlwaysPresent: 1
+T6794 000:130.156     Device entry created:  PY32F071x8
+T6794 000:130.179       ChipInfo:
+T6794 000:130.201         Vendor:        Puya
+T6794 000:130.241         Name:          PY32F071x8
+T6794 000:130.275         WorkRAMAddr:   0x20000000
+T6794 000:130.308         WorkRAMSize:   0x00002000
+T6794 000:130.342         Core:          JLINK_CORE_CORTEX_M0
+T6794 000:130.376       FlashBankInfo:
+T6794 000:130.398         Name:          Main Flash
+T6794 000:130.431         BaseAddr:      0x08000000
+T6794 000:130.465         MaxSize:       0x00010000
+T6794 000:130.707         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:130.745         AlwaysPresent: 1
+T6794 000:130.779       FlashBankInfo:
+T6794 000:130.802         Name:          Option Bytes
+T6794 000:130.836         BaseAddr:      0x1FFF3100
+T6794 000:130.869         MaxSize:       0x00000020
+T6794 000:131.102         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:131.140         AlwaysPresent: 1
+T6794 000:131.179     Device entry created:  PY32F071x9
+T6794 000:131.202       ChipInfo:
+T6794 000:131.224         Vendor:        Puya
+T6794 000:131.257         Name:          PY32F071x9
+T6794 000:131.291         WorkRAMAddr:   0x20000000
+T6794 000:131.325         WorkRAMSize:   0x00003000
+T6794 000:131.358         Core:          JLINK_CORE_CORTEX_M0
+T6794 000:131.392       FlashBankInfo:
+T6794 000:131.414         Name:          Main Flash
+T6794 000:131.447         BaseAddr:      0x08000000
+T6794 000:131.481         MaxSize:       0x00018000
+T6794 000:131.716         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:131.755         AlwaysPresent: 1
+T6794 000:131.789       FlashBankInfo:
+T6794 000:131.811         Name:          Option Bytes
+T6794 000:131.845         BaseAddr:      0x1FFF3100
+T6794 000:131.879         MaxSize:       0x00000020
+T6794 000:132.111         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:132.150         AlwaysPresent: 1
+T6794 000:132.188     Device entry created:  PY32F071xB
+T6794 000:132.210       ChipInfo:
+T6794 000:132.232         Vendor:        Puya
+T6794 000:132.266         Name:          PY32F071xB
+T6794 000:132.299         WorkRAMAddr:   0x20000000
+T6794 000:132.333         WorkRAMSize:   0x00004000
+T6794 000:132.366         Core:          JLINK_CORE_CORTEX_M0
+T6794 000:132.400       FlashBankInfo:
+T6794 000:132.422         Name:          Main Flash
+T6794 000:132.455         BaseAddr:      0x08000000
+T6794 000:132.489         MaxSize:       0x00020000
+T6794 000:132.724         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:132.763         AlwaysPresent: 1
+T6794 000:132.797       FlashBankInfo:
+T6794 000:132.819         Name:          Option Bytes
+T6794 000:132.853         BaseAddr:      0x1FFF3100
+T6794 000:132.886         MaxSize:       0x00000020
+T6794 000:133.117         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:133.156         AlwaysPresent: 1
+T6794 000:133.195     Device entry created:  PY32F072x6
+T6794 000:133.217       ChipInfo:
+T6794 000:133.240         Vendor:        Puya
+T6794 000:133.273         Name:          PY32F072x6
+T6794 000:133.307         WorkRAMAddr:   0x20000000
+T6794 000:133.341         WorkRAMSize:   0x00001000
+T6794 000:133.374         Core:          JLINK_CORE_CORTEX_M0
+T6794 000:133.408       FlashBankInfo:
+T6794 000:133.430         Name:          Main Flash
+T6794 000:133.464         BaseAddr:      0x08000000
+T6794 000:133.501         MaxSize:       0x00008000
+T6794 000:133.737         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:133.776         AlwaysPresent: 1
+T6794 000:133.810       FlashBankInfo:
+T6794 000:133.832         Name:          Option Bytes
+T6794 000:133.866         BaseAddr:      0x1FFF3100
+T6794 000:133.900         MaxSize:       0x00000020
+T6794 000:134.132         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:134.171         AlwaysPresent: 1
+T6794 000:134.210     Device entry created:  PY32F072x8
+T6794 000:134.233       ChipInfo:
+T6794 000:134.255         Vendor:        Puya
+T6794 000:134.288         Name:          PY32F072x8
+T6794 000:134.322         WorkRAMAddr:   0x20000000
+T6794 000:134.355         WorkRAMSize:   0x00002000
+T6794 000:134.389         Core:          JLINK_CORE_CORTEX_M0
+T6794 000:134.498       FlashBankInfo:
+T6794 000:134.521         Name:          Main Flash
+T6794 000:134.554         BaseAddr:      0x08000000
+T6794 000:134.588         MaxSize:       0x00010000
+T6794 000:134.838         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:134.877         AlwaysPresent: 1
+T6794 000:134.911       FlashBankInfo:
+T6794 000:134.933         Name:          Option Bytes
+T6794 000:134.967         BaseAddr:      0x1FFF3100
+T6794 000:135.000         MaxSize:       0x00000020
+T6794 000:135.233         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:135.272         AlwaysPresent: 1
+T6794 000:135.311     Device entry created:  PY32F072x9
+T6794 000:135.334       ChipInfo:
+T6794 000:135.356         Vendor:        Puya
+T6794 000:135.390         Name:          PY32F072x9
+T6794 000:135.423         WorkRAMAddr:   0x20000000
+T6794 000:135.457         WorkRAMSize:   0x00003000
+T6794 000:135.493         Core:          JLINK_CORE_CORTEX_M0
+T6794 000:135.528       FlashBankInfo:
+T6794 000:135.551         Name:          Main Flash
+T6794 000:135.584         BaseAddr:      0x08000000
+T6794 000:135.618         MaxSize:       0x00018000
+T6794 000:135.852         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:135.891         AlwaysPresent: 1
+T6794 000:135.931       FlashBankInfo:
+T6794 000:135.958         Name:          Option Bytes
+T6794 000:135.997         BaseAddr:      0x1FFF3100
+T6794 000:136.036         MaxSize:       0x00000020
+T6794 000:136.361         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:136.411         AlwaysPresent: 1
+T6794 000:136.460     Device entry created:  PY32F072xB
+T6794 000:136.492       ChipInfo:
+T6794 000:136.519         Vendor:        Puya
+T6794 000:136.558         Name:          PY32F072xB
+T6794 000:136.605         WorkRAMAddr:   0x20000000
+T6794 000:136.639         WorkRAMSize:   0x00004000
+T6794 000:136.673         Core:          JLINK_CORE_CORTEX_M0
+T6794 000:136.707       FlashBankInfo:
+T6794 000:136.729         Name:          Main Flash
+T6794 000:136.763         BaseAddr:      0x08000000
+T6794 000:136.796         MaxSize:       0x00020000
+T6794 000:137.115         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:137.156         AlwaysPresent: 1
+T6794 000:137.190       FlashBankInfo:
+T6794 000:137.213         Name:          Option Bytes
+T6794 000:137.248         BaseAddr:      0x1FFF3100
+T6794 000:137.281         MaxSize:       0x00000020
+T6794 000:137.533         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:137.573         AlwaysPresent: 1
+T6794 000:137.617     Device entry created:  PY32F403x6
+T6794 000:137.640       ChipInfo:
+T6794 000:137.663         Vendor:        Puya
+T6794 000:137.696         Name:          PY32F403x6
+T6794 000:137.730         WorkRAMAddr:   0x20000000
+T6794 000:137.764         WorkRAMSize:   0x00004000
+T6794 000:137.810         Core:          JLINK_CORE_CORTEX_M4
+T6794 000:137.844       FlashBankInfo:
+T6794 000:137.866         Name:          Main Flash
+T6794 000:137.899         BaseAddr:      0x08000000
+T6794 000:137.933         MaxSize:       0x00008000
+T6794 000:138.170         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:138.209         AlwaysPresent: 1
+T6794 000:138.243       FlashBankInfo:
+T6794 000:138.265         Name:          Option Bytes
+T6794 000:138.299         BaseAddr:      0x1FFF5000
+T6794 000:138.333         MaxSize:       0x00000010
+T6794 000:138.574         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:138.613         AlwaysPresent: 1
+T6794 000:138.653     Device entry created:  PY32F403x8
+T6794 000:138.676       ChipInfo:
+T6794 000:138.698         Vendor:        Puya
+T6794 000:138.732         Name:          PY32F403x8
+T6794 000:138.765         WorkRAMAddr:   0x20000000
+T6794 000:138.799         WorkRAMSize:   0x00006000
+T6794 000:138.834         Core:          JLINK_CORE_CORTEX_M4
+T6794 000:138.868       FlashBankInfo:
+T6794 000:138.890         Name:          Main Flash
+T6794 000:138.923         BaseAddr:      0x08000000
+T6794 000:138.957         MaxSize:       0x00010000
+T6794 000:139.207         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:139.246         AlwaysPresent: 1
+T6794 000:139.280       FlashBankInfo:
+T6794 000:139.303         Name:          Option Bytes
+T6794 000:139.336         BaseAddr:      0x1FFF5000
+T6794 000:139.370         MaxSize:       0x00000010
+T6794 000:139.605         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:139.644         AlwaysPresent: 1
+T6794 000:139.682     Device entry created:  PY32F403xB
+T6794 000:139.705       ChipInfo:
+T6794 000:139.727         Vendor:        Puya
+T6794 000:139.760         Name:          PY32F403xB
+T6794 000:139.794         WorkRAMAddr:   0x20000000
+T6794 000:139.828         WorkRAMSize:   0x00008000
+T6794 000:139.863         Core:          JLINK_CORE_CORTEX_M4
+T6794 000:139.896       FlashBankInfo:
+T6794 000:139.919         Name:          Main Flash
+T6794 000:139.952         BaseAddr:      0x08000000
+T6794 000:139.986         MaxSize:       0x00020000
+T6794 000:140.223         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:140.261         AlwaysPresent: 1
+T6794 000:140.295       FlashBankInfo:
+T6794 000:140.318         Name:          Option Bytes
+T6794 000:140.351         BaseAddr:      0x1FFF5000
+T6794 000:140.385         MaxSize:       0x00000010
+T6794 000:140.624         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:140.662         AlwaysPresent: 1
+T6794 000:140.702     Device entry created:  PY32F403xC
+T6794 000:140.725       ChipInfo:
+T6794 000:140.747         Vendor:        Puya
+T6794 000:140.780         Name:          PY32F403xC
+T6794 000:140.814         WorkRAMAddr:   0x20000000
+T6794 000:140.848         WorkRAMSize:   0x0000C000
+T6794 000:140.883         Core:          JLINK_CORE_CORTEX_M4
+T6794 000:140.916       FlashBankInfo:
+T6794 000:140.939         Name:          Main Flash
+T6794 000:140.972         BaseAddr:      0x08000000
+T6794 000:141.006         MaxSize:       0x00040000
+T6794 000:141.241         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:141.280         AlwaysPresent: 1
+T6794 000:141.314       FlashBankInfo:
+T6794 000:141.336         Name:          Option Bytes
+T6794 000:141.370         BaseAddr:      0x1FFF5000
+T6794 000:141.403         MaxSize:       0x00000010
+T6794 000:141.635         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:141.674         AlwaysPresent: 1
+T6794 000:141.713     Device entry created:  PY32F403xD
+T6794 000:141.736       ChipInfo:
+T6794 000:141.758         Vendor:        Puya
+T6794 000:141.791         Name:          PY32F403xD
+T6794 000:141.825         WorkRAMAddr:   0x20000000
+T6794 000:141.859         WorkRAMSize:   0x00010000
+T6794 000:141.894         Core:          JLINK_CORE_CORTEX_M4
+T6794 000:141.927       FlashBankInfo:
+T6794 000:141.949         Name:          Main Flash
+T6794 000:141.983         BaseAddr:      0x08000000
+T6794 000:142.016         MaxSize:       0x00060000
+T6794 000:142.253         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:142.292         AlwaysPresent: 1
+T6794 000:142.325       FlashBankInfo:
+T6794 000:142.348         Name:          Option Bytes
+T6794 000:142.382         BaseAddr:      0x1FFF5000
+T6794 000:142.415         MaxSize:       0x00000010
+T6794 000:142.681         LoaderType:    FLASH_ALGO_TYPE_CMSIS
+T6794 000:142.732         AlwaysPresent: 1
+T6794 000:143.773   Device "CORTEX-M0" selected.
+T6794 000:144.355 - 43.232ms returns 0x00
+T6794 000:144.537 JLINK_ExecCommand("Device = PY32F002Bx5", ...). 
+T6794 000:144.826   
+  ***** Error: 
+T6794 000:144.905   Error while loading algo for flash bank @ 0x08000000: No loader specified
+T6794 000:144.981 - 0.394ms returns 0xFFFFFFFF
+T6794 000:146.536 JLINK_ExecCommand("DisableConnectionTimeout", ...). 
+T6794 000:146.594 - 0.014ms returns 0x01
+T6794 000:146.620 JLINK_GetHardwareVersion()
+T6794 000:146.644 - 0.034ms returns 95000
+T6794 000:146.675 JLINK_GetDLLVersion()
+T6794 000:146.697 - 0.033ms returns 76704
+T6794 000:146.721 JLINK_GetOEMString(...)
+T6794 000:146.747 JLINK_GetFirmwareString(...)
+T6794 000:146.770 - 0.040ms
+T6794 000:147.306 JLINK_GetDLLVersion()
+T6794 000:147.334 - 0.039ms returns 76704
+T6794 000:147.359 JLINK_GetCompileDateTime()
+T6794 000:147.381 - 0.033ms
+T6794 000:147.553 JLINK_GetFirmwareString(...)
+T6794 000:147.578 - 0.036ms
+T6794 000:147.749 JLINK_GetHardwareVersion()
+T6794 000:147.774 - 0.036ms returns 95000
+T6794 000:147.944 JLINK_GetSN()
+T6794 000:147.970 - 0.037ms returns 69531493
+T6794 000:148.140 JLINK_GetOEMString(...)
+T6794 000:148.454 JLINK_TIF_Select(JLINKARM_TIF_SWD)
+T6794 000:150.758 - 2.366ms returns 0x00
+T6794 000:150.846 JLINK_HasError()
+T6794 000:150.892 JLINK_SetSpeed(2000)
+T6794 000:151.915 - 1.098ms
+T6794 000:152.028 JLINK_GetId()
+T6794 000:154.624   Found SW-DP with ID 0x0BC11477
+T6794 000:160.332   DPIDR: 0x0BC11477
+T6794 000:160.560   CoreSight SoC-400 or earlier
+T6794 000:160.745   Scanning AP map to find all available APs
+T6794 000:162.236   AP[1]: Stopped AP scan as end of AP map has been reached
+T6794 000:162.428   AP[0]: AHB-AP (IDR: 0x04770031)
+T6794 000:162.613   Iterating through AP map to find AHB-AP to use
+T6794 000:164.296   AP[0]: Core found
+T6794 000:164.487   AP[0]: AHB-AP ROM base: 0xE00FF000
+T6794 000:165.418   CPUID register: 0x410CC601. Implementer code: 0x41 (ARM)
+T6794 000:165.612   Found Cortex-M0 r0p1, Little endian.
+T6794 000:267.935   -- Max. mem block: 0x00010C40
+T6794 000:268.719   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T6794 000:270.017   CPU_WriteMem(4 bytes @ 0xE000EDF0)
+T6794 000:270.917   CPU_ReadMem(4 bytes @ 0xE0002000)
+T6794 000:272.272   FPUnit: 4 code (BP) slots and 0 literal slots
+T6794 000:272.353   CPU_ReadMem(4 bytes @ 0xE000EDFC)
+T6794 000:273.129   CPU_WriteMem(4 bytes @ 0xE000EDFC)
+T6794 000:274.767   CPU_ReadMem(4 bytes @ 0xE0001000)
+T6794 000:276.048   CPU_WriteMem(4 bytes @ 0xE0001000)
+T6794 000:277.920   CoreSight components:
+T6794 000:278.421   ROMTbl[0] @ E00FF000
+T6794 000:278.503   CPU_ReadMem(64 bytes @ 0xE00FF000)
+T6794 000:279.793   CPU_ReadMem(32 bytes @ 0xE000EFE0)
+T6794 000:281.603   [0][0]: E000E000 CID B105E00D PID 000BB008 SCS
+T6794 000:281.720   CPU_ReadMem(32 bytes @ 0xE0001FE0)
+T6794 000:283.516   [0][1]: E0001000 CID B105E00D PID 000BB00A DWT
+T6794 000:283.615   CPU_ReadMem(32 bytes @ 0xE0002FE0)
+T6794 000:285.587   [0][2]: E0002000 CID B105E00D PID 000BB00B FPB
+T6794 000:286.551 - 134.557ms returns 0x0BC11477
+T6794 000:286.629 JLINK_GetDeviceFamily
+T6794 000:286.682 - 0.074ms returns 6
+T6794 000:287.191 JLINK_ReadMem(0xE00FFFF0, 0x10 Bytes, ...)
+T6794 000:287.272   CPU_ReadMem(16 bytes @ 0xE00FFFF0)
+T6794 000:288.161   Data:  0D 00 00 00 10 00 00 00 05 00 00 00 B1 00 00 00
+T6794 000:288.233 - 1.061ms returns 0
+T6794 000:288.279 JLINK_ReadMem(0xE00FFFD0, 0x20 Bytes, ...)
+T6794 000:288.329   CPU_ReadMem(32 bytes @ 0xE00FFFD0)
+T6794 000:289.257   Data:  04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ...
+T6794 000:289.330 - 1.070ms returns 0
+T6794 000:289.375 JLINK_ReadMem(0xE00FF000, 0x18 Bytes, ...)
+T6794 000:289.424   CPU_ReadMem(24 bytes @ 0xE00FF000)
+T6794 000:290.327   Data:  03 F0 F0 FF 03 20 F0 FF 03 30 F0 FF 00 00 00 00 ...
+T6794 000:290.399 - 1.043ms returns 0
+T6794 000:290.445 JLINK_ReadMemU32(0xE000ED00, 0x1 Items)
+T6794 000:290.495   CPU_ReadMem(4 bytes @ 0xE000ED00)
+T6794 000:291.230   Data:  01 C6 0C 41
+T6794 000:291.303   Debug reg: CPUID
+T6794 000:291.359 - 0.933ms returns 1 (0x1)
+T6794 000:291.405 JLINK_HasError()
+T6794 000:291.447 JLINK_SetResetType(JLINKARM_CM3_RESET_TYPE_NORMAL)
+T6794 000:291.486 - 0.057ms returns JLINKARM_CM3_RESET_TYPE_NORMAL
+T6794 000:291.527 JLINK_Reset()
+T6794 000:291.592   CPU is running
+T6794 000:291.651   CPU_WriteMem(4 bytes @ 0xE000EDF0)
+T6794 000:292.383   CPU is running
+T6794 000:292.458   CPU_WriteMem(4 bytes @ 0xE000EDFC)
+T6794 000:293.731   Reset: Halt core after reset via DEMCR.VC_CORERESET.
+T6794 000:295.291   Reset: Reset device via AIRCR.SYSRESETREQ.
+T6794 000:295.369   CPU is running
+T6794 000:295.429   CPU_WriteMem(4 bytes @ 0xE000ED0C)
+T6794 000:349.629   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T6794 000:350.511   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T6794 000:351.279   CPU is running
+T6794 000:351.368   CPU_WriteMem(4 bytes @ 0xE000EDF0)
+T6794 000:352.175   CPU is running
+T6794 000:352.262   CPU_WriteMem(4 bytes @ 0xE000EDFC)
+T6794 000:364.524   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T6794 000:369.417   CPU_WriteMem(4 bytes @ 0xE0002000)
+T6794 000:370.234   CPU_ReadMem(4 bytes @ 0xE000EDFC)
+T6794 000:371.001   CPU_ReadMem(4 bytes @ 0xE0001000)
+T6794 000:371.752   CPU_WriteMem(4 bytes @ 0xE0001000)
+T6794 000:372.510 - 81.018ms
+T6794 000:372.728 JLINK_HasError()
+T6794 000:372.791 JLINK_ReadReg(R15 (PC))
+T6794 000:372.845 - 0.074ms returns 0x080000D4
+T6794 000:372.887 JLINK_ReadReg(XPSR)
+T6794 000:372.926 - 0.058ms returns 0x41000000
+T6794 000:372.968 JLINK_Halt()
+T6794 000:373.006 - 0.056ms returns 0x00
+T6794 000:373.046 JLINK_IsHalted()
+T6794 000:373.085 - 0.057ms returns TRUE
+T6794 000:373.126 JLINK_ReadMemU32(0xE000EDF0, 0x1 Items)
+T6794 000:373.175   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T6794 000:373.920   Data:  03 00 03 00
+T6794 000:373.993   Debug reg: DHCSR
+T6794 000:374.049 - 0.942ms returns 1 (0x1)
+T6794 000:374.100 JLINK_WriteU32_64(0xE000EDF0, 0xA05F0003)
+T6794 000:374.140   Debug reg: DHCSR
+T6794 000:374.634   CPU_WriteMem(4 bytes @ 0xE000EDF0)
+T6794 000:375.406 - 1.340ms returns 0 (0x00000000)
+T6794 000:375.468 JLINK_WriteU32_64(0xE000EDFC, 0x01000000)
+T6794 000:375.509   Debug reg: DEMCR
+T6794 000:375.577   CPU_WriteMem(4 bytes @ 0xE000EDFC)
+T6794 000:376.289 - 0.855ms returns 0 (0x00000000)
+T6794 000:377.669 JLINK_GetHWStatus(...)
+T6794 000:378.243 - 0.614ms returns 0
+T6794 000:378.938 JLINK_GetNumBPUnits(Type = 0xFFFFFF00)
+T6794 000:378.997 - 0.081ms returns 0x04
+T6794 000:379.046 JLINK_GetNumBPUnits(Type = 0xF0)
+T6794 000:379.099 - 0.076ms returns 0x2000
+T6794 000:379.146 JLINK_GetNumWPUnits()
+T6794 000:379.184 - 0.056ms returns 2
+T6794 000:380.123 JLINK_GetSpeed()
+T6794 000:380.178 - 0.073ms returns 2000
+T6794 000:380.815 JLINK_ReadMemU32(0xE000E004, 0x1 Items)
+T6794 000:380.898   CPU_ReadMem(4 bytes @ 0xE000E004)
+T6794 000:381.705   Data:  00 00 00 00
+T6794 000:381.783 - 0.988ms returns 1 (0x1)
+T6794 000:381.851 JLINK_HasError()
+T6794 000:381.895 JLINK_ReadReg(R15 (PC))
+T6794 000:381.943 - 0.066ms returns 0x080000D4
+T6794 000:381.984 JLINK_ReadReg(XPSR)
+T6794 000:382.023 - 0.058ms returns 0x41000000
+T6794 000:491.755 JLINK_HasError()
+T6794 000:491.895 JLINK_SetResetType(JLINKARM_CM3_RESET_TYPE_NORMAL)
+T6794 000:491.937 - 0.061ms returns JLINKARM_CM3_RESET_TYPE_NORMAL
+T6794 000:491.980 JLINK_Reset()
+T6794 000:492.048   CPU_WriteMem(4 bytes @ 0xE000EDF0)
+T6794 000:492.890   CPU_WriteMem(4 bytes @ 0xE000EDFC)
+T6794 000:494.099   Reset: Halt core after reset via DEMCR.VC_CORERESET.
+T6794 000:495.559   Reset: Reset device via AIRCR.SYSRESETREQ.
+T6794 000:495.640   CPU_WriteMem(4 bytes @ 0xE000ED0C)
+T6794 000:549.581   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T6794 000:551.199   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T6794 000:552.087   CPU_WriteMem(4 bytes @ 0xE000EDF0)
+T6794 000:553.274   CPU_WriteMem(4 bytes @ 0xE000EDFC)
+T6794 000:559.838   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T6794 000:565.709   CPU_WriteMem(4 bytes @ 0xE0002000)
+T6794 000:566.622   CPU_ReadMem(4 bytes @ 0xE000EDFC)
+T6794 000:567.473   CPU_ReadMem(4 bytes @ 0xE0001000)
+T6794 000:568.297   CPU_WriteMem(4 bytes @ 0xE0001000)
+T6794 000:569.094 - 77.151ms
+T6794 000:569.297 JLINK_HasError()
+T6794 000:569.361 JLINK_ReadReg(R15 (PC))
+T6794 000:569.409 - 0.068ms returns 0x080000D4
+T6794 000:569.452 JLINK_ReadReg(XPSR)
+T6794 000:569.491 - 0.058ms returns 0x41000000
+T6794 000:570.436 JLINK_ReadMem(0x080000D4, 0x3C Bytes, ...)
+T6794 000:570.498   CPU_ReadMem(60 bytes @ 0x080000D4)
+T6794 000:571.736   Data:  04 48 80 47 04 48 00 47 FE E7 FE E7 FE E7 FE E7 ...
+T6794 000:571.808 - 1.391ms returns 0
+T6794 002:325.632 JLINK_ReadMem(0x00000000, 0x78 Bytes, ...)
+T6794 002:325.704   CPU_ReadMem(120 bytes @ 0x00000000)
+T6794 002:327.492   Data:  E8 04 00 20 D5 00 00 08 A9 13 00 08 49 03 00 08 ...
+T6794 002:327.599 - 1.978ms returns 0
+T6794 003:412.332 JLINK_ReadMem(0x20000088, 0x20 Bytes, ...)
+T6794 003:412.402   CPU_ReadMem(32 bytes @ 0x20000088)
+T6794 003:413.332   Data:  3C 49 00 E0 08 60 16 69 F6 03 FB D4 50 69 A0 43 ...
+T6794 003:413.373 - 1.052ms returns 0
+T75AC 003:466.161 JLINK_HasError()
+T75AC 003:466.217 JLINK_SetBPEx(Addr = 0x08001B04, Type = 0xFFFFFFF2)
+T75AC 003:466.247 - 0.041ms returns 0x00000001
+T75AC 003:466.271 JLINK_HasError()
+T75AC 003:466.293 JLINK_SetBPEx(Addr = 0x0800202E, Type = 0xFFFFFFF2)
+T75AC 003:466.315 - 0.032ms returns 0x00000002
+T75AC 003:466.337 JLINK_HasError()
+T75AC 003:466.359 JLINK_HasError()
+T75AC 003:466.381 JLINK_Go()
+T75AC 003:467.267   CPU_WriteMem(4 bytes @ 0xE0002000)
+T75AC 003:468.031   CPU_WriteMem(4 bytes @ 0xE0002000)
+T75AC 003:468.743   CPU_ReadMem(4 bytes @ 0xE0001000)
+T75AC 003:469.642   CPU_WriteMem(4 bytes @ 0xE0001000)
+T75AC 003:470.285   CPU_WriteMem(4 bytes @ 0xE0002008)
+T75AC 003:470.336   CPU_WriteMem(4 bytes @ 0xE000200C)
+T75AC 003:470.370   CPU_WriteMem(4 bytes @ 0xE0002010)
+T75AC 003:470.406   CPU_WriteMem(4 bytes @ 0xE0002014)
+T75AC 003:471.713   CPU_WriteMem(4 bytes @ 0xE0001004)
+T75AC 003:473.145 - 6.802ms
+T75AC 003:573.302 JLINK_HasError()
+T75AC 003:573.366 JLINK_IsHalted()
+T75AC 003:577.225 - 3.890ms returns TRUE
+T75AC 003:577.275 JLINK_HasError()
+T75AC 003:577.299 JLINK_Halt()
+T75AC 003:577.322 - 0.041ms returns 0x00
+T75AC 003:577.355 JLINK_IsHalted()
+T75AC 003:577.378 - 0.033ms returns TRUE
+T75AC 003:577.405 JLINK_IsHalted()
+T75AC 003:577.429 - 0.034ms returns TRUE
+T75AC 003:577.455 JLINK_IsHalted()
+T75AC 003:577.475 - 0.031ms returns TRUE
+T75AC 003:577.546 JLINK_HasError()
+T75AC 003:577.578 JLINK_ReadReg(R15 (PC))
+T75AC 003:577.607 - 0.040ms returns 0x08001B04
+T75AC 003:577.630 JLINK_ReadReg(XPSR)
+T75AC 003:577.655 - 0.036ms returns 0x61000000
+T75AC 003:577.680 JLINK_HasError()
+T75AC 003:577.705 JLINK_ClrBPEx(BPHandle = 0x00000001)
+T75AC 003:577.729 - 0.036ms returns 0x00
+T75AC 003:577.754 JLINK_HasError()
+T75AC 003:577.778 JLINK_ClrBPEx(BPHandle = 0x00000002)
+T75AC 003:577.801 - 0.034ms returns 0x00
+T75AC 003:577.826 JLINK_HasError()
+T75AC 003:577.848 JLINK_HasError()
+T75AC 003:577.874 JLINK_ReadMemU32(0xE000ED30, 0x1 Items)
+T75AC 003:577.905   CPU_ReadMem(4 bytes @ 0xE000ED30)
+T75AC 003:578.519   Data:  02 00 00 00
+T75AC 003:578.562 - 0.698ms returns 1 (0x1)
+T75AC 003:578.587 JLINK_ReadMemU32(0xE0001028, 0x1 Items)
+T75AC 003:578.615   CPU_ReadMem(4 bytes @ 0xE0001028)
+T75AC 003:579.193   Data:  00 00 00 00
+T75AC 003:579.241   Debug reg: DWT_FUNC[0]
+T75AC 003:579.272 - 0.695ms returns 1 (0x1)
+T75AC 003:579.297 JLINK_ReadMemU32(0xE0001038, 0x1 Items)
+T75AC 003:579.325   CPU_ReadMem(4 bytes @ 0xE0001038)
+T75AC 003:579.912   Data:  00 00 00 00
+T75AC 003:579.973   Debug reg: DWT_FUNC[1]
+T75AC 003:580.017 - 0.735ms returns 1 (0x1)
+T75AC 003:580.099 JLINK_HasError()
+T75AC 003:580.130 JLINK_ReadReg(R0)
+T75AC 003:580.161 - 0.044ms returns 0x08001B05
+T75AC 003:580.189 JLINK_ReadReg(R1)
+T75AC 003:580.216 - 0.046ms returns 0x200004E8
+T75AC 003:580.253 JLINK_ReadReg(R2)
+T75AC 003:580.285 - 0.051ms returns 0x00000000
+T75AC 003:580.322 JLINK_ReadReg(R3)
+T75AC 003:580.359 - 0.051ms returns 0x08001939
+T75AC 003:580.391 JLINK_ReadReg(R4)
+T75AC 003:580.428 - 0.050ms returns 0x08002A28
+T75AC 003:580.463 JLINK_ReadReg(R5)
+T75AC 003:580.496 - 0.051ms returns 0x00000001
+T75AC 003:580.534 JLINK_ReadReg(R6)
+T75AC 003:580.565 - 0.044ms returns 0x08002A28
+T75AC 003:580.593 JLINK_ReadReg(R7)
+T75AC 003:580.620 - 0.039ms returns 0x00000000
+T75AC 003:580.647 JLINK_ReadReg(R8)
+T75AC 003:580.684 - 0.049ms returns 0x00000000
+T75AC 003:580.712 JLINK_ReadReg(R9)
+T75AC 003:580.739 - 0.040ms returns 0x20000188
+T75AC 003:580.767 JLINK_ReadReg(R10)
+T75AC 003:580.800 - 0.050ms returns 0x00000000
+T75AC 003:580.834 JLINK_ReadReg(R11)
+T75AC 003:580.864 - 0.050ms returns 0x00000000
+T75AC 003:580.901 JLINK_ReadReg(R12)
+T75AC 003:580.936 - 0.051ms returns 0x00000000
+T75AC 003:580.969 JLINK_ReadReg(R13 (SP))
+T75AC 003:581.013 - 0.062ms returns 0x200004E8
+T75AC 003:581.054 JLINK_ReadReg(R14)
+T75AC 003:581.087 - 0.051ms returns 0x08000139
+T75AC 003:581.125 JLINK_ReadReg(R15 (PC))
+T75AC 003:581.156 - 0.044ms returns 0x08001B04
+T75AC 003:581.184 JLINK_ReadReg(XPSR)
+T75AC 003:581.210 - 0.038ms returns 0x61000000
+T75AC 003:581.238 JLINK_ReadReg(MSP)
+T75AC 003:581.263 - 0.038ms returns 0x200004E8
+T75AC 003:581.290 JLINK_ReadReg(PSP)
+T75AC 003:581.317 - 0.039ms returns 0x20000800
+T75AC 003:581.344 JLINK_ReadReg(CFBP)
+T75AC 003:581.371 - 0.039ms returns 0x00000000
+T6794 003:581.927 JLINK_ReadMem(0x2000004E, 0x1 Bytes, ...)
+T6794 003:581.981   CPU_ReadMem(1 bytes @ 0x2000004E)
+T6794 003:582.616   Data:  00
+T6794 003:582.660 - 0.743ms returns 0
+T6794 003:582.719 JLINK_ReadMem(0x00000000, 0x4 Bytes, ...)
+T6794 003:582.753   CPU_ReadMem(4 bytes @ 0x00000000)
+T6794 003:583.394   Data:  E8 04 00 20
+T6794 003:583.445 - 0.736ms returns 0
+T6794 003:585.837 JLINK_HasError()
+T6794 003:586.058 JLINK_ReadMem(0x20000088, 0x20 Bytes, ...)
+T6794 003:586.098   CPU_ReadMem(32 bytes @ 0x20000088)
+T6794 003:586.963   Data:  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ...
+T6794 003:587.022 - 0.978ms returns 0
+T6794 003:589.180 JLINK_ReadMem(0x08001B04, 0x3C Bytes, ...)
+T6794 003:589.249   CPU_ReadMem(64 bytes @ 0x08001B00)
+T6794 003:590.395    -- Updating DA cache (64 bytes @ 0x08001B00)
+T6794 003:590.454    -- Read from DA cache (60 bytes @ 0x08001B04)
+T6794 003:590.488   Data:  F8 B5 FE F7 B8 FB 00 F0 05 FB FE F7 71 FF E1 21 ...
+T6794 003:590.519 - 1.349ms returns 0
+T75AC 004:753.539 JLINK_HasError()
+T75AC 004:753.618 JLINK_SetBPEx(Addr = 0x0800202E, Type = 0xFFFFFFF2)
+T75AC 004:753.653 - 0.047ms returns 0x00000003
+T75AC 004:753.678 JLINK_HasError()
+T75AC 004:753.702 JLINK_HasError()
+T75AC 004:753.726 JLINK_Go()
+T75AC 004:754.500   CPU_WriteMem(4 bytes @ 0xE0002000)
+T75AC 004:755.298   CPU_ReadMem(4 bytes @ 0xE0001000)
+T75AC 004:756.029   CPU_WriteMem(4 bytes @ 0xE0002008)
+T75AC 004:756.082   CPU_WriteMem(4 bytes @ 0xE000200C)
+T75AC 004:757.777 - 4.074ms
+T75AC 004:857.950 JLINK_HasError()
+T75AC 004:858.060 JLINK_IsHalted()
+T75AC 004:859.245 - 1.260ms returns FALSE
+T75AC 004:959.650 JLINK_HasError()
+T75AC 004:959.757 JLINK_IsHalted()
+T75AC 004:960.709 - 0.989ms returns FALSE
+T75AC 005:061.096 JLINK_HasError()
+T75AC 005:061.205 JLINK_IsHalted()
+T75AC 005:062.049 - 0.879ms returns FALSE
+T75AC 005:162.761 JLINK_HasError()
+T75AC 005:162.859 JLINK_IsHalted()
+T75AC 005:163.699 - 0.875ms returns FALSE
+T75AC 005:264.072 JLINK_HasError()
+T75AC 005:264.181 JLINK_IsHalted()
+T75AC 005:265.395 - 1.288ms returns FALSE
+T75AC 005:365.723 JLINK_HasError()
+T75AC 005:365.835 JLINK_IsHalted()
+T75AC 005:367.636 - 1.876ms returns FALSE
+T75AC 005:468.327 JLINK_HasError()
+T75AC 005:468.429 JLINK_IsHalted()
+T75AC 005:469.226 - 0.831ms returns FALSE
+T75AC 005:570.312 JLINK_HasError()
+T75AC 005:570.417 JLINK_IsHalted()
+T75AC 005:571.904 - 1.561ms returns FALSE
+T75AC 005:672.650 JLINK_HasError()
+T75AC 005:672.751 JLINK_IsHalted()
+T75AC 005:673.995 - 1.318ms returns FALSE
+T75AC 005:774.446 JLINK_HasError()
+T75AC 005:774.554 JLINK_IsHalted()
+T75AC 005:775.446 - 0.931ms returns FALSE
+T75AC 005:875.938 JLINK_HasError()
+T75AC 005:876.043 JLINK_IsHalted()
+T75AC 005:877.254 - 1.284ms returns FALSE
+T75AC 005:977.675 JLINK_HasError()
+T75AC 005:977.783 JLINK_IsHalted()
+T75AC 005:978.925 - 1.218ms returns FALSE
+T75AC 006:079.168 JLINK_HasError()
+T75AC 006:079.267 JLINK_IsHalted()
+T75AC 006:080.044 - 0.814ms returns FALSE
+T75AC 006:180.207 JLINK_HasError()
+T75AC 006:180.299 JLINK_IsHalted()
+T75AC 006:181.122 - 0.858ms returns FALSE
+T75AC 006:281.249 JLINK_HasError()
+T75AC 006:281.347 JLINK_IsHalted()
+T75AC 006:282.661 - 1.389ms returns FALSE
+T75AC 006:382.855 JLINK_HasError()
+T75AC 006:382.951 JLINK_IsHalted()
+T75AC 006:383.755 - 0.847ms returns FALSE
+T75AC 006:484.288 JLINK_HasError()
+T75AC 006:484.405 JLINK_Halt()
+T75AC 006:488.530 - 4.179ms returns 0x00
+T75AC 006:488.605 JLINK_IsHalted()
+T75AC 006:488.639 - 0.046ms returns TRUE
+T75AC 006:488.664 JLINK_IsHalted()
+T75AC 006:488.687 - 0.033ms returns TRUE
+T75AC 006:488.710 JLINK_IsHalted()
+T75AC 006:488.733 - 0.033ms returns TRUE
+T75AC 006:488.759 JLINK_HasError()
+T75AC 006:488.785 JLINK_ReadReg(R15 (PC))
+T75AC 006:488.813 - 0.039ms returns 0x08001FE8
+T75AC 006:488.837 JLINK_ReadReg(XPSR)
+T75AC 006:488.860 - 0.034ms returns 0x61000000
+T75AC 006:488.886 JLINK_HasError()
+T75AC 006:488.910 JLINK_ClrBPEx(BPHandle = 0x00000003)
+T75AC 006:488.933 - 0.034ms returns 0x00
+T75AC 006:488.957 JLINK_HasError()
+T75AC 006:488.981 JLINK_HasError()
+T75AC 006:489.005 JLINK_ReadMemU32(0xE000ED30, 0x1 Items)
+T75AC 006:489.038   CPU_ReadMem(4 bytes @ 0xE000ED30)
+T75AC 006:489.699   Data:  01 00 00 00
+T75AC 006:489.742 - 0.747ms returns 1 (0x1)
+T75AC 006:489.769 JLINK_ReadMemU32(0xE0001028, 0x1 Items)
+T75AC 006:489.798   CPU_ReadMem(4 bytes @ 0xE0001028)
+T75AC 006:490.491   Data:  00 00 00 00
+T75AC 006:490.565   Debug reg: DWT_FUNC[0]
+T75AC 006:490.621 - 0.871ms returns 1 (0x1)
+T75AC 006:490.666 JLINK_ReadMemU32(0xE0001038, 0x1 Items)
+T75AC 006:490.715   CPU_ReadMem(4 bytes @ 0xE0001038)
+T75AC 006:491.514   Data:  00 00 00 00
+T75AC 006:491.588   Debug reg: DWT_FUNC[1]
+T75AC 006:491.643 - 0.996ms returns 1 (0x1)
+T75AC 006:491.749 JLINK_HasError()
+T75AC 006:491.790 JLINK_ReadReg(R0)
+T75AC 006:491.819 - 0.040ms returns 0x00000000
+T75AC 006:491.843 JLINK_ReadReg(R1)
+T75AC 006:491.866 - 0.034ms returns 0x00000080
+T75AC 006:491.890 JLINK_ReadReg(R2)
+T75AC 006:491.912 - 0.034ms returns 0x00000007
+T75AC 006:491.936 JLINK_ReadReg(R3)
+T75AC 006:491.959 - 0.033ms returns 0x00000000
+T75AC 006:491.983 JLINK_ReadReg(R4)
+T75AC 006:492.006 - 0.034ms returns 0x00000000
+T75AC 006:492.030 JLINK_ReadReg(R5)
+T75AC 006:492.052 - 0.033ms returns 0x00000001
+T75AC 006:492.076 JLINK_ReadReg(R6)
+T75AC 006:492.099 - 0.033ms returns 0x08002A28
+T75AC 006:492.123 JLINK_ReadReg(R7)
+T75AC 006:492.145 - 0.033ms returns 0x00000000
+T75AC 006:492.169 JLINK_ReadReg(R8)
+T75AC 006:492.192 - 0.034ms returns 0x00000000
+T75AC 006:492.216 JLINK_ReadReg(R9)
+T75AC 006:492.239 - 0.033ms returns 0x20000188
+T75AC 006:492.262 JLINK_ReadReg(R10)
+T75AC 006:492.285 - 0.033ms returns 0x00000000
+T75AC 006:492.309 JLINK_ReadReg(R11)
+T75AC 006:492.332 - 0.034ms returns 0x00000000
+T75AC 006:492.355 JLINK_ReadReg(R12)
+T75AC 006:492.378 - 0.034ms returns 0x00000000
+T75AC 006:492.402 JLINK_ReadReg(R13 (SP))
+T75AC 006:492.425 - 0.034ms returns 0x200004D0
+T75AC 006:492.449 JLINK_ReadReg(R14)
+T75AC 006:492.478 - 0.040ms returns 0x08000F95
+T75AC 006:492.502 JLINK_ReadReg(R15 (PC))
+T75AC 006:492.525 - 0.034ms returns 0x08001FE8
+T75AC 006:492.549 JLINK_ReadReg(XPSR)
+T75AC 006:492.571 - 0.033ms returns 0x61000000
+T75AC 006:492.595 JLINK_ReadReg(MSP)
+T75AC 006:492.618 - 0.033ms returns 0x200004D0
+T75AC 006:492.642 JLINK_ReadReg(PSP)
+T75AC 006:492.664 - 0.033ms returns 0x20000800
+T75AC 006:492.688 JLINK_ReadReg(CFBP)
+T75AC 006:492.711 - 0.034ms returns 0x00000000
+T6794 006:492.961 JLINK_ReadMem(0x200004E4, 0x4 Bytes, ...)
+T6794 006:493.038   CPU_ReadMem(4 bytes @ 0x200004E4)
+T6794 006:493.750   Data:  39 01 00 08
+T6794 006:493.829 - 0.889ms returns 0
+T6794 006:493.893 JLINK_ReadMem(0x2000004E, 0x1 Bytes, ...)
+T6794 006:493.948   CPU_ReadMem(1 bytes @ 0x2000004E)
+T6794 006:494.659   Data:  00
+T6794 006:494.739 - 0.867ms returns 0
+T6794 006:494.792 JLINK_ReadMem(0x00000000, 0x4 Bytes, ...)
+T6794 006:494.847   CPU_ReadMem(4 bytes @ 0x00000000)
+T6794 006:495.551   Data:  E8 04 00 20
+T6794 006:495.629 - 0.859ms returns 0
+T6794 006:495.710 JLINK_HasError()
+T6794 006:499.030 JLINK_ReadMem(0x20000088, 0x20 Bytes, ...)
+T6794 006:499.142   CPU_ReadMem(32 bytes @ 0x20000088)
+T6794 006:500.086   Data:  42 25 1A 78 6E B8 A4 35 1E FF 06 00 01 09 20 02 ...
+T6794 006:500.133 - 1.115ms returns 0
+T6794 006:502.886 JLINK_ReadMem(0x08001FE8, 0x18 Bytes, ...)
+T6794 006:502.990   CPU_ReadMem(64 bytes @ 0x08001FC0)
+T6794 006:504.316    -- Updating DA cache (64 bytes @ 0x08001FC0)
+T6794 006:504.407    -- Read from DA cache (24 bytes @ 0x08001FE8)
+T6794 006:504.444   Data:  00 D1 72 E0 00 20 3C 49 08 70 07 22 0C 21 3B 48 ...
+T6794 006:504.479 - 1.604ms returns 0
+T6794 006:504.510 JLINK_ReadMem(0x08002000, 0x24 Bytes, ...)
+T6794 006:504.549   CPU_ReadMem(64 bytes @ 0x08002000)
+T6794 006:505.700    -- Updating DA cache (64 bytes @ 0x08002000)
+T6794 006:505.745    -- Read from DA cache (36 bytes @ 0x08002000)
+T6794 006:505.779   Data:  56 D0 38 48 C0 7B 02 28 2C D1 36 48 00 7C 15 28 ...
+T6794 006:505.812 - 1.313ms returns 0
+T75AC 009:353.712 JLINK_HasError()
+T75AC 009:353.818 JLINK_SetBPEx(Addr = 0x0800202E, Type = 0xFFFFFFF2)
+T75AC 009:353.874 - 0.078ms returns 0x00000004
+T75AC 009:353.921 JLINK_HasError()
+T75AC 009:353.965 JLINK_HasError()
+T75AC 009:354.010 JLINK_Go()
+T75AC 009:354.819   CPU_WriteMem(4 bytes @ 0xE0002000)
+T75AC 009:355.671   CPU_ReadMem(4 bytes @ 0xE0001000)
+T75AC 009:357.168 - 3.181ms
+T75AC 009:458.109 JLINK_HasError()
+T75AC 009:458.212 JLINK_IsHalted()
+T75AC 009:459.062 - 0.885ms returns FALSE
+T75AC 009:559.424 JLINK_HasError()
+T75AC 009:559.532 JLINK_IsHalted()
+T75AC 009:560.438 - 0.945ms returns FALSE
+T75AC 009:660.880 JLINK_HasError()
+T75AC 009:660.990 JLINK_IsHalted()
+T75AC 009:662.298 - 1.381ms returns FALSE
+T75AC 009:762.620 JLINK_HasError()
+T75AC 009:762.716 JLINK_IsHalted()
+T75AC 009:763.511 - 0.829ms returns FALSE
+T75AC 009:863.642 JLINK_HasError()
+T75AC 009:863.742 JLINK_IsHalted()
+T75AC 009:864.654 - 0.946ms returns FALSE
+T75AC 009:964.948 JLINK_HasError()
+T75AC 009:965.059 JLINK_IsHalted()
+T75AC 009:966.597 - 1.612ms returns FALSE
+T75AC 010:067.016 JLINK_HasError()
+T75AC 010:067.124 JLINK_IsHalted()
+T75AC 010:067.995 - 0.905ms returns FALSE
+T75AC 010:168.354 JLINK_HasError()
+T75AC 010:168.463 JLINK_IsHalted()
+T75AC 010:169.680 - 1.291ms returns FALSE
+T75AC 010:270.128 JLINK_HasError()
+T75AC 010:270.236 JLINK_IsHalted()
+T75AC 010:271.081 - 0.880ms returns FALSE
+T75AC 010:371.415 JLINK_HasError()
+T75AC 010:371.522 JLINK_IsHalted()
+T75AC 010:372.404 - 0.921ms returns FALSE
+T75AC 010:472.818 JLINK_HasError()
+T75AC 010:472.926 JLINK_IsHalted()
+T75AC 010:473.742 - 0.850ms returns FALSE
+T75AC 010:574.122 JLINK_HasError()
+T75AC 010:574.230 JLINK_IsHalted()
+T75AC 010:575.282 - 1.092ms returns FALSE
+T75AC 010:675.660 JLINK_HasError()
+T75AC 010:675.769 JLINK_IsHalted()
+T75AC 010:676.654 - 0.920ms returns FALSE
+T75AC 010:777.129 JLINK_HasError()
+T75AC 010:777.230 JLINK_IsHalted()
+T75AC 010:778.056 - 0.862ms returns FALSE
+T75AC 010:878.781 JLINK_HasError()
+T75AC 010:878.878 JLINK_IsHalted()
+T75AC 010:883.416 - 4.609ms returns TRUE
+T75AC 010:883.519 JLINK_HasError()
+T75AC 010:883.563 JLINK_Halt()
+T75AC 010:883.602 - 0.057ms returns 0x00
+T75AC 010:883.643 JLINK_IsHalted()
+T75AC 010:883.681 - 0.056ms returns TRUE
+T75AC 010:883.722 JLINK_IsHalted()
+T75AC 010:883.759 - 0.056ms returns TRUE
+T75AC 010:883.799 JLINK_IsHalted()
+T75AC 010:883.836 - 0.056ms returns TRUE
+T75AC 010:883.879 JLINK_HasError()
+T75AC 010:883.921 JLINK_ReadReg(R15 (PC))
+T75AC 010:883.966 - 0.064ms returns 0x0800202E
+T75AC 010:884.006 JLINK_ReadReg(XPSR)
+T75AC 010:884.045 - 0.057ms returns 0x61000000
+T75AC 010:884.087 JLINK_HasError()
+T75AC 010:884.128 JLINK_ClrBPEx(BPHandle = 0x00000004)
+T75AC 010:884.168 - 0.059ms returns 0x00
+T75AC 010:884.208 JLINK_HasError()
+T75AC 010:884.258 JLINK_HasError()
+T75AC 010:884.298 JLINK_ReadMemU32(0xE000ED30, 0x1 Items)
+T75AC 010:884.350   CPU_ReadMem(4 bytes @ 0xE000ED30)
+T75AC 010:885.149   Data:  02 00 00 00
+T75AC 010:885.223 - 1.016ms returns 1 (0x1)
+T75AC 010:885.364 JLINK_ReadMemU32(0xE0001028, 0x1 Items)
+T75AC 010:885.427   CPU_ReadMem(4 bytes @ 0xE0001028)
+T75AC 010:886.546   Data:  00 00 00 00
+T75AC 010:886.658   Debug reg: DWT_FUNC[0]
+T75AC 010:886.715 - 1.369ms returns 1 (0x1)
+T75AC 010:886.884 JLINK_ReadMemU32(0xE0001038, 0x1 Items)
+T75AC 010:886.949   CPU_ReadMem(4 bytes @ 0xE0001038)
+T75AC 010:888.079   Data:  00 00 00 00
+T75AC 010:888.192   Debug reg: DWT_FUNC[1]
+T75AC 010:888.263 - 1.399ms returns 1 (0x1)
+T75AC 010:888.390 JLINK_HasError()
+T75AC 010:888.436 JLINK_ReadReg(R0)
+T75AC 010:888.488 - 0.071ms returns 0x00000001
+T75AC 010:888.529 JLINK_ReadReg(R1)
+T75AC 010:888.568 - 0.058ms returns 0x2000004E
+T75AC 010:888.609 JLINK_ReadReg(R2)
+T75AC 010:888.647 - 0.057ms returns 0x000000C5
+T75AC 010:888.688 JLINK_ReadReg(R3)
+T75AC 010:888.726 - 0.057ms returns 0x20000088
+T75AC 010:888.766 JLINK_ReadReg(R4)
+T75AC 010:888.805 - 0.076ms returns 0x00000024
+T75AC 010:888.868 JLINK_ReadReg(R5)
+T75AC 010:888.928 - 0.080ms returns 0x00000001
+T75AC 010:888.972 JLINK_ReadReg(R6)
+T75AC 010:889.011 - 0.058ms returns 0x08002A28
+T75AC 010:889.051 JLINK_ReadReg(R7)
+T75AC 010:889.090 - 0.057ms returns 0x00000000
+T75AC 010:889.131 JLINK_ReadReg(R8)
+T75AC 010:889.169 - 0.057ms returns 0x00000000
+T75AC 010:889.209 JLINK_ReadReg(R9)
+T75AC 010:889.248 - 0.057ms returns 0x20000188
+T75AC 010:889.288 JLINK_ReadReg(R10)
+T75AC 010:889.327 - 0.057ms returns 0x00000000
+T75AC 010:889.367 JLINK_ReadReg(R11)
+T75AC 010:889.405 - 0.057ms returns 0x00000000
+T75AC 010:889.446 JLINK_ReadReg(R12)
+T75AC 010:889.484 - 0.057ms returns 0x00000000
+T75AC 010:889.525 JLINK_ReadReg(R13 (SP))
+T75AC 010:889.564 - 0.058ms returns 0x200004D0
+T75AC 010:889.605 JLINK_ReadReg(R14)
+T75AC 010:889.643 - 0.057ms returns 0x08000BB5
+T75AC 010:889.683 JLINK_ReadReg(R15 (PC))
+T75AC 010:889.723 - 0.058ms returns 0x0800202E
+T75AC 010:889.763 JLINK_ReadReg(XPSR)
+T75AC 010:889.802 - 0.057ms returns 0x61000000
+T75AC 010:889.849 JLINK_ReadReg(MSP)
+T75AC 010:889.888 - 0.057ms returns 0x200004D0
+T75AC 010:889.928 JLINK_ReadReg(PSP)
+T75AC 010:889.966 - 0.057ms returns 0x20000800
+T75AC 010:890.007 JLINK_ReadReg(CFBP)
+T75AC 010:890.045 - 0.057ms returns 0x00000000
+T6794 010:890.357 JLINK_ReadMem(0x200004E4, 0x4 Bytes, ...)
+T6794 010:890.434   CPU_ReadMem(4 bytes @ 0x200004E4)
+T6794 010:891.272   Data:  39 01 00 08
+T6794 010:891.346 - 1.008ms returns 0
+T6794 010:891.406 JLINK_ReadMem(0x2000004E, 0x1 Bytes, ...)
+T6794 010:891.456   CPU_ReadMem(1 bytes @ 0x2000004E)
+T6794 010:892.674   Data:  2E
+T6794 010:892.807 - 1.421ms returns 0
+T6794 010:892.875 JLINK_ReadMem(0x00000000, 0x4 Bytes, ...)
+T6794 010:892.940   CPU_ReadMem(4 bytes @ 0x00000000)
+T6794 010:893.764   Data:  E8 04 00 20
+T6794 010:893.837 - 0.982ms returns 0
+T6794 010:894.000 JLINK_HasError()
+T6794 010:898.836 JLINK_ReadMem(0x20000088, 0x20 Bytes, ...)
+T6794 010:898.934   CPU_ReadMem(32 bytes @ 0x20000088)
+T6794 010:899.971   Data:  60 24 60 6E 5C CA 53 7E 02 01 02 1A FF 4C 00 02 ...
+T6794 010:900.045 - 1.228ms returns 0
+T6794 010:944.102 JLINK_ReadMem(0x0800202E, 0x2 Bytes, ...)
+T6794 010:944.222   CPU_ReadMem(64 bytes @ 0x08002000)
+T6794 010:945.521    -- Updating DA cache (64 bytes @ 0x08002000)
+T6794 010:945.596    -- Read from DA cache (2 bytes @ 0x0800202E)
+T6794 010:945.654   Data:  04 20
+T6794 010:945.711 - 1.628ms returns 0
+T6794 010:945.764 JLINK_ReadMem(0x08002030, 0x3C Bytes, ...)
+T6794 010:945.813   CPU_ReadMem(64 bytes @ 0x08002040)
+T6794 010:947.092    -- Updating DA cache (64 bytes @ 0x08002040)
+T6794 010:947.167    -- Read from DA cache (60 bytes @ 0x08002030)
+T6794 010:947.225   Data:  2E 49 88 61 2B 48 00 7D 02 28 02 D1 04 20 2B 49 ...
+T6794 010:947.281 - 1.536ms returns 0
+T75AC 019:745.481 JLINK_HasError()
+T75AC 019:745.563 JLINK_Step()
+T75AC 019:746.492    -- Read from DA cache (2 bytes @ 0x0800202E)
+T75AC 019:746.570   CPU_ReadMem(4 bytes @ 0xE000ED18)
+T75AC 019:747.243   CPU_WriteMem(4 bytes @ 0xE000ED18)
+T75AC 019:747.976   CPU_ReadMem(4 bytes @ 0xE000ED18)
+T75AC 019:748.635   CPU_WriteMem(4 bytes @ 0xE000ED18)
+T75AC 019:749.303   CPU_ReadMem(4 bytes @ 0xE0001004)
+T75AC 019:749.928   -- Simulated
+T75AC 019:749.972 - 4.420ms returns 0
+T75AC 019:750.004 JLINK_HasError()
+T75AC 019:750.030 JLINK_ReadReg(R15 (PC))
+T75AC 019:750.060 - 0.041ms returns 0x08002030
+T75AC 019:750.085 JLINK_ReadReg(XPSR)
+T75AC 019:750.108 - 0.034ms returns 0x21000000
+T75AC 019:750.134 JLINK_HasError()
+T75AC 019:750.158 JLINK_SetBPEx(Addr = 0x0800202E, Type = 0xFFFFFFF2)
+T75AC 019:750.192 - 0.045ms returns 0x00000005
+T75AC 019:750.216 JLINK_HasError()
+T75AC 019:750.239 JLINK_HasError()
+T75AC 019:750.263 JLINK_Go()
+T75AC 019:750.292   CPU_WriteMem(4 bytes @ 0xE0002000)
+T75AC 019:750.971   CPU_ReadMem(4 bytes @ 0xE0001000)
+T75AC 019:751.622   CPU_WriteMem(4 bytes @ 0xE0001004)
+T75AC 019:754.069 - 3.825ms
+T75AC 019:854.880 JLINK_HasError()
+T75AC 019:854.980 JLINK_IsHalted()
+T75AC 019:856.709 - 1.802ms returns FALSE
+T75AC 019:957.163 JLINK_HasError()
+T75AC 019:957.272 JLINK_IsHalted()
+T75AC 019:958.448 - 1.250ms returns FALSE
+T75AC 020:059.429 JLINK_HasError()
+T75AC 020:059.514 JLINK_IsHalted()
+T75AC 020:060.813 - 1.372ms returns FALSE
+T75AC 020:161.225 JLINK_HasError()
+T75AC 020:161.333 JLINK_IsHalted()
+T75AC 020:162.183 - 1.035ms returns FALSE
+T75AC 020:262.909 JLINK_HasError()
+T75AC 020:263.010 JLINK_IsHalted()
+T75AC 020:264.590 - 1.654ms returns FALSE
+T75AC 020:365.632 JLINK_HasError()
+T75AC 020:365.737 JLINK_IsHalted()
+T75AC 020:366.864 - 1.200ms returns FALSE
+T75AC 020:467.269 JLINK_HasError()
+T75AC 020:467.378 JLINK_IsHalted()
+T75AC 020:468.200 - 0.885ms returns FALSE
+T75AC 020:569.325 JLINK_HasError()
+T75AC 020:569.440 JLINK_IsHalted()
+T75AC 020:570.278 - 0.874ms returns FALSE
+T75AC 020:670.748 JLINK_HasError()
+T75AC 020:670.855 JLINK_IsHalted()
+T75AC 020:671.680 - 0.860ms returns FALSE
+T75AC 020:772.247 JLINK_HasError()
+T75AC 020:772.364 JLINK_IsHalted()
+T75AC 020:773.626 - 1.338ms returns FALSE
+T75AC 020:874.044 JLINK_HasError()
+T75AC 020:874.153 JLINK_IsHalted()
+T75AC 020:875.390 - 1.312ms returns FALSE
+T75AC 020:976.107 JLINK_HasError()
+T75AC 020:976.224 JLINK_IsHalted()
+T75AC 020:977.450 - 1.300ms returns FALSE
+T75AC 021:077.866 JLINK_HasError()
+T75AC 021:077.975 JLINK_IsHalted()
+T75AC 021:078.800 - 0.875ms returns FALSE
+T75AC 021:179.210 JLINK_HasError()
+T75AC 021:179.324 JLINK_IsHalted()
+T75AC 021:180.163 - 0.877ms returns FALSE
+T75AC 021:280.658 JLINK_HasError()
+T75AC 021:280.766 JLINK_IsHalted()
+T75AC 021:281.552 - 0.835ms returns FALSE
+T75AC 021:381.728 JLINK_HasError()
+T75AC 021:381.833 JLINK_IsHalted()
+T75AC 021:382.641 - 0.843ms returns FALSE
+T75AC 021:483.600 JLINK_HasError()
+T75AC 021:483.685 JLINK_IsHalted()
+T75AC 021:485.367 - 1.755ms returns FALSE
+T75AC 021:588.470 JLINK_HasError()
+T75AC 021:588.587 JLINK_IsHalted()
+T75AC 021:589.394 - 0.845ms returns FALSE
+T75AC 021:690.022 JLINK_HasError()
+T75AC 021:690.132 JLINK_IsHalted()
+T75AC 021:691.379 - 1.320ms returns FALSE
+T75AC 021:791.731 JLINK_HasError()
+T75AC 021:791.835 JLINK_IsHalted()
+T75AC 021:796.597 - 4.838ms returns TRUE
+T75AC 021:796.714 JLINK_HasError()
+T75AC 021:796.766 JLINK_Halt()
+T75AC 021:796.811 - 0.067ms returns 0x00
+T75AC 021:796.860 JLINK_IsHalted()
+T75AC 021:796.928 - 0.090ms returns TRUE
+T75AC 021:796.976 JLINK_IsHalted()
+T75AC 021:797.021 - 0.067ms returns TRUE
+T75AC 021:797.069 JLINK_IsHalted()
+T75AC 021:797.113 - 0.067ms returns TRUE
+T75AC 021:797.162 JLINK_HasError()
+T75AC 021:797.210 JLINK_ReadReg(R15 (PC))
+T75AC 021:797.264 - 0.076ms returns 0x0800202E
+T75AC 021:797.312 JLINK_ReadReg(XPSR)
+T75AC 021:797.358 - 0.068ms returns 0x61000000
+T75AC 021:797.407 JLINK_HasError()
+T75AC 021:797.454 JLINK_ClrBPEx(BPHandle = 0x00000005)
+T75AC 021:797.501 - 0.069ms returns 0x00
+T75AC 021:797.549 JLINK_HasError()
+T75AC 021:797.596 JLINK_HasError()
+T75AC 021:797.643 JLINK_ReadMemU32(0xE000ED30, 0x1 Items)
+T75AC 021:797.702   CPU_ReadMem(4 bytes @ 0xE000ED30)
+T75AC 021:798.627   Data:  02 00 00 00
+T75AC 021:798.717 - 1.097ms returns 1 (0x1)
+T75AC 021:798.780 JLINK_ReadMemU32(0xE0001028, 0x1 Items)
+T75AC 021:798.846   CPU_ReadMem(4 bytes @ 0xE0001028)
+T75AC 021:800.219   Data:  00 00 00 00
+T75AC 021:800.305   Debug reg: DWT_FUNC[0]
+T75AC 021:800.362 - 1.600ms returns 1 (0x1)
+T75AC 021:800.415 JLINK_ReadMemU32(0xE0001038, 0x1 Items)
+T75AC 021:800.485   CPU_ReadMem(4 bytes @ 0xE0001038)
+T75AC 021:801.236   Data:  00 00 00 00
+T75AC 021:801.309   Debug reg: DWT_FUNC[1]
+T75AC 021:801.379 - 0.982ms returns 1 (0x1)
+T75AC 021:801.512 JLINK_HasError()
+T75AC 021:801.576 JLINK_ReadReg(R0)
+T75AC 021:801.623 - 0.066ms returns 0x00000001
+T75AC 021:801.665 JLINK_ReadReg(R1)
+T75AC 021:801.704 - 0.058ms returns 0x2000004E
+T75AC 021:801.745 JLINK_ReadReg(R2)
+T75AC 021:801.783 - 0.057ms returns 0x000000C5
+T75AC 021:801.824 JLINK_ReadReg(R3)
+T75AC 021:801.863 - 0.057ms returns 0x20000088
+T75AC 021:801.903 JLINK_ReadReg(R4)
+T75AC 021:801.941 - 0.057ms returns 0x00000024
+T75AC 021:801.982 JLINK_ReadReg(R5)
+T75AC 021:802.021 - 0.057ms returns 0x00000001
+T75AC 021:802.061 JLINK_ReadReg(R6)
+T75AC 021:802.099 - 0.057ms returns 0x08002A28
+T75AC 021:802.139 JLINK_ReadReg(R7)
+T75AC 021:802.178 - 0.066ms returns 0x00000000
+T75AC 021:802.227 JLINK_ReadReg(R8)
+T75AC 021:802.265 - 0.057ms returns 0x00000000
+T75AC 021:802.306 JLINK_ReadReg(R9)
+T75AC 021:802.344 - 0.057ms returns 0x20000188
+T75AC 021:802.384 JLINK_ReadReg(R10)
+T75AC 021:802.422 - 0.057ms returns 0x00000000
+T75AC 021:802.462 JLINK_ReadReg(R11)
+T75AC 021:802.501 - 0.057ms returns 0x00000000
+T75AC 021:802.541 JLINK_ReadReg(R12)
+T75AC 021:802.579 - 0.057ms returns 0x00000000
+T75AC 021:802.619 JLINK_ReadReg(R13 (SP))
+T75AC 021:802.658 - 0.057ms returns 0x200004D0
+T75AC 021:802.698 JLINK_ReadReg(R14)
+T75AC 021:802.736 - 0.057ms returns 0x08000BB5
+T75AC 021:802.776 JLINK_ReadReg(R15 (PC))
+T75AC 021:802.816 - 0.058ms returns 0x0800202E
+T75AC 021:802.856 JLINK_ReadReg(XPSR)
+T75AC 021:802.894 - 0.057ms returns 0x61000000
+T75AC 021:802.934 JLINK_ReadReg(MSP)
+T75AC 021:802.972 - 0.057ms returns 0x200004D0
+T75AC 021:803.012 JLINK_ReadReg(PSP)
+T75AC 021:803.051 - 0.057ms returns 0x20000800
+T75AC 021:803.091 JLINK_ReadReg(CFBP)
+T75AC 021:803.129 - 0.057ms returns 0x00000000
+T6794 021:803.403 JLINK_ReadMem(0x200004E4, 0x4 Bytes, ...)
+T6794 021:803.472   CPU_ReadMem(4 bytes @ 0x200004E4)
+T6794 021:804.208   Data:  39 01 00 08
+T6794 021:804.281 - 0.897ms returns 0
+T6794 021:804.341 JLINK_ReadMem(0x2000004E, 0x1 Bytes, ...)
+T6794 021:804.391   CPU_ReadMem(1 bytes @ 0x2000004E)
+T6794 021:805.102   Data:  3A
+T6794 021:805.175 - 0.912ms returns 0
+T6794 021:805.292 JLINK_ReadMem(0x00000000, 0x4 Bytes, ...)
+T6794 021:805.354   CPU_ReadMem(4 bytes @ 0x00000000)
+T6794 021:806.045   Data:  E8 04 00 20
+T6794 021:806.127 - 0.858ms returns 0
+T6794 021:806.273 JLINK_HasError()
+T6794 021:811.381 JLINK_ReadMem(0x20000088, 0x20 Bytes, ...)
+T6794 021:811.484   CPU_ReadMem(32 bytes @ 0x20000088)
+T6794 021:812.632   Data:  60 24 1D 12 46 71 17 75 02 01 02 1A FF 4C 00 02 ...
+T6794 021:812.715 - 1.353ms returns 0
+T6794 031:563.910 JLINK_HasError()
+T6794 031:572.481 JLINK_Close()
+T6794 031:573.553   CPU_WriteMem(4 bytes @ 0xE0002008)
+T6794 031:574.793   CPU_ReadMem(4 bytes @ 0xE0001000)
+T6794 031:575.626   CPU_WriteMem(4 bytes @ 0xE0001000)
+T6794 031:600.364 - 27.969ms
+T6794 031:600.477   
+T6794 031:600.522   Closed
